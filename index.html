@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>Hmainq · AI 应用与游戏开发</title>
+<meta name="description" content="Hmainq 的个人主页。记录 AI 应用开发、语音识别、问答评测与 Unity 游戏创作。">
+<link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+<main>
+<section id="top">
+<div class="film"><video muted playsinline preload="auto" poster="assets/img/cave.jpg" src="assets/cave.mp4" aria-hidden="true"></video></div>
+<header>
+<a class="logo" href="#top"><svg viewBox="0 0 50 34" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 29 17 8 23 16 32 3 49 29H1ZM12 29 23 16 33 29M25 29 33 18 41 29"/><circle cx="8" cy="6" r="3" fill="currentColor" stroke="none"/></svg>Hmainq</a>
+<nav><a href="#notes" data-en="AI map">AI 地图</a><a href="#about" data-en="Journal">成长手记</a><a href="#work" data-en="Project">作品</a><a href="#contact" data-en="Contact">联系</a></nav>
+<button id="lang" aria-label="Switch language">EN</button>
+</header>
+<div class="intro">
+<small><i></i> AI  &amp;  GAME DEVELOPMENT</small>
+<h1 data-en="Hi, I’m Hmainq.">你好，我是 Hmainq</h1>
+<p data-en="I build small AI tools for everyday tasks and create worlds in Unity that invite you to linger.">我用 AI 开发学习工具，也用 Unity 搭建让人愿意停下脚步的世界。</p>
+<a class="line" href="#notes"><span data-en="Explore my AI map">探索 AI 地图</span> <b>↓</b></a>
+</div>
+<div class="caption"><span><span data-en="Longquan Valley · The Grotto">龙泉谷 · 藏剑洞</span></span>
+<button id="play" aria-label="暂停"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="21"/><circle class="progress" cx="22" cy="22" r="21" pathLength="1"/></svg></button></div>
+</section>
+<section id="notes">
+ <div class="wrap network">
+  <div class="heading">
+   <small data-en="Study notes · Dec 17, 2026">学习笔记 · 2026.12.17</small>
+   <h2 data-en="My AI map">我的 AI 地图</h2>
+   <div id="topics" role="group" aria-label="Topic"><button data-en="LLMs">大模型</button><button data-en="ML">机器学习</button><button data-en="Tools">开发工具</button></div>
+  </div>
+  <div class="orbit-stage"><div id="graph" role="group" aria-label="AI concepts">
+   <canvas aria-hidden="true"></canvas>
+  </div>
+  <div class="orbit-caption"><span data-en="Drag to rotate · Select to explore">拖动旋转 · 点击探索</span><button id="reset-orbit" data-en="Reset view">复位</button></div></div>
+  <div class="reader">
+   <div aria-live="polite" id="concept"><h3></h3><p></p></div>
+   <div id="related" class="open"><div><div id="chips"></div></div></div>
+   <div class="controls"><button class="round prev" aria-label="上一个概念"></button><span id="count"></span><button class="round next" aria-label="下一个概念"></button><button id="browse" data-en="All 55 terms ›">全部 55 个词条 ›</button></div>
+  </div>
+ </div>
+</section>
+<section id="about">
+ <div class="wrap">
+  <small data-en="Development journal">成长手记</small>
+  <h2 data-en="Two tools I’m learning from.">最近，我在做两件小事。</h2>
+  <div class="pair">
+   <article>
+    <div class="demo audio" aria-hidden="true"><div id="wave"></div><div class="timeline">00:00 <i></i> 00:18</div></div>
+    <div class="copy">
+     <small data-en="Classroom assistant">陪课助手</small>
+     <h3 data-en="Finding that one sentence.">找回课堂上的那句话。</h3>
+     <p data-en="I kept losing my place while taking notes. In my Mac app, each transcribed passage carries a timestamp. When a term sounds wrong, I can find it in the recording and listen again.">上课时，刚记下一个术语，下一句就跟丢了。我给 Mac 上的陪课助手加了时间戳。课后看到没听清的词，就能顺着逐字稿找到那一段录音。</p>
+     <a href="#notes" data-key="上下文" data-en="Explore context">了解上下文</a>
+    </div>
+   </article>
+   <article>
+    <div class="demo version">
+     <div class="answer"><span data-en="Hotel limit per person, per night">住宿上限 · 每人每晚</span><strong aria-live="polite">¥500</strong></div>
+     <div id="versions" role="group" aria-label="Policy version"><button aria-pressed="true" data-en="A">初版</button><button aria-pressed="false" data-en="B">新版</button><button aria-pressed="false" data-en="Revert">回退</button></div>
+    </div>
+    <div class="copy">
+     <small data-en="Policy Q&A · training exercise">报销问答助手 · 实训</small>
+     <h3 data-en="Same question, new answer.">同一道题，换个版本再问。</h3>
+     <p data-en="I tested a policy assistant with one question across three runs. When the hotel limit changed, I checked the figure, the source and the need for prior approval. I ran it again after rollback.">做小组验收时，我把同一道住宿费问题问了三遍。初版、新版、回退，金额要跟着变，引用的条款也要对。最容易漏掉的，是超限要「事先」批准。</p>
+     <a href="#notes" data-key="验收" data-en="Explore acceptance criteria">了解验收条件</a>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+<section id="work">
+ <div class="wrap">
+  <div class="project">
+   <div><small>Unity 6 · HDRP</small><h2 data-en="Forged in Fire">百炼成锋</h2></div>
+   <a href="forged.html" class="pill"><span data-en="View project">进入项目</span> ↗</a>
+  </div>
+  <figure>
+   <div class="screen">
+    <video muted playsinline preload="none" poster="assets/img/gate.jpg" src="assets/gate.mp4" aria-hidden="true"></video>
+    <video muted playsinline preload="none" poster="assets/img/stone.jpg" src="assets/stone.mp4" aria-hidden="true"></video>
+    <button class="round" id="cinema" aria-label="暂停"></button>
+   </div>
+   <figcaption>
+    <div aria-live="polite">
+     <p data-en="The gate. I framed the courtyard with the eaves and let the light lead to the steps."><strong>山门。</strong>透过枫叶和飞檐，望向石阶。</p>
+     <p hidden data-en="The path. Close to the ground, the gaps between the stones catch fallen leaves and broken patches of light."><strong>石路。</strong>贴近石面，看树影掠过落叶。</p>
+    </div>
+    <div id="shots"><button aria-pressed="true" data-en="Gate">山门</button><button aria-pressed="false" data-en="Path">石路</button></div>
+   </figcaption>
+  </figure>
+ </div>
+</section>
+<footer id="contact" class="wrap">
+ <h2 data-en="What are you building?">最近，你在做什么？</h2>
+ <p data-en="I’d love to talk about AI tools, game worlds or a problem you’re working on.">欢迎聊聊 AI 工具、游戏场景，或你正在解决的小问题。</p>
+ <a href="mailto:3289327452@qq.com">3289327452@qq.com ↗</a> <a href="https://github.com/3289327452-lab">GitHub ↗</a>
+ <div>© 2026 Hmainq<a href="#top" data-en="Back to top ↑">回到顶部 ↑</a></div>
+</footer>
+</main>
+<dialog aria-labelledby="dictTitle">
+ <div class="search"><button class="round" id="close" aria-label="关闭">×</button>
+ <h3 id="dictTitle" data-en="55 terms">55 个词条</h3>
+ <input id="query" type="search" placeholder="搜索概念或关键词" aria-label="搜索概念或关键词">
+ </div>
+ <div id="results"></div>
+</dialog>
+<script src="js/knowledge.js"></script><script src="js/orbit.js"></script><script src="js/home.js"></script></body></html>
